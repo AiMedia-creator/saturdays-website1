@@ -38,6 +38,7 @@
   "@type": "CafeOrCoffeeShop",
   "@id": "https://saturdayseg.com/#cafe",
   "name": "Saturdays Specialty Coffee",
+  "alternateName": ["ساترديز سبيشالتي كوفي", "ساترديز كافيه"],
   "slogan": "Coffee that feels like a day off",
   "description": "Specialty coffee shop and matcha bar in Ard El Golf, Nasr City, Cairo serving espresso drinks, iced and blended lattes, and Japanese matcha.",
   "servesCuisine": "Coffee, Beverages",
@@ -157,7 +158,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link rel="preconnect" href="https://images.deliveryhero.io" />
-<link href="https://fonts.googleapis.com/css2?family=Shantell+Sans:wght@700;800&family=Instrument+Sans:wght@400;600;700&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@400;700&family=Shantell+Sans:wght@700;800&family=Instrument+Sans:wght@400;600;700&display=swap" rel="stylesheet" />
 
 <style>
 :root{
@@ -377,6 +378,10 @@ section{padding:clamp(72px,9vw,120px) 0}
 
 /* FAQ */
 #faq{background:var(--cream);padding-top:0}
+#ar{background:var(--cream);padding-top:0}
+#ar,#ar h2,#ar summary{font-family:'Noto Sans Arabic',Tahoma,system-ui,sans-serif}
+#ar .sec-head h2{letter-spacing:0}
+#ar .sec-head h2 .tilt{transform:none}
 .faq-list{max-width:800px}
 .faq-list details{background:var(--paper);border-radius:20px;padding:6px 24px;margin-bottom:12px;box-shadow:var(--shadow)}
 .faq-list summary{font-family:'Shantell Sans',cursive;font-weight:700;font-size:1.12rem;cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:14px;min-height:56px}
@@ -641,6 +646,37 @@ footer .tag{font-family:'Shantell Sans',cursive;font-weight:700}
       <details>
         <summary>Can I sit in or take away?</summary>
         <p>Both — dine in, take away, or order delivery through Talabat.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section id="ar" lang="ar" dir="rtl" aria-labelledby="arTitle">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="arTitle">ساترديز <span class="tilt">سبيشالتي كوفي</span></h2>
+      <p>كافيه قهوة مختصة وبار ماتشا في أرض الجولف، مدينة نصر، القاهرة. إسبريسو، لاتيه ساخن ومثلج، مشروبات بلندد، وماتشا يابانية تُحضَّر عند الطلب.</p>
+    </div>
+    <div class="faq-list">
+      <details>
+        <summary>فين مكان ساترديز؟</summary>
+        <p>١٥ شارع المحروقي، أرض الجولف، مدينة نصر، القاهرة، على بُعد دقائق من مصر الجديدة والميريلاند.</p>
+      </details>
+      <details>
+        <summary>مواعيد العمل إيه؟</summary>
+        <p>مفتوحين يوميًا من ٩ الصبح لحد ٩ بالليل.</p>
+      </details>
+      <details>
+        <summary>فيه توصيل؟</summary>
+        <p>أيوه، اطلب من خلال <a href="https://www.talabat.com/egypt/restaurant/776995/saturdays-specialty-coffee" target="_blank" rel="noopener">طلبات</a> في أرض الجولف ومدينة نصر، أو كلمنا على <a href="tel:+201557897297" dir="ltr">015 57897297</a> للتيك أواي.</p>
+      </details>
+      <details>
+        <summary>أسعار القهوة كام؟</summary>
+        <p>الأمريكانو من ٩٠ جنيه، ومعظم المشروبات من ٩٠ لـ ١٨٥ جنيه. الأسعار حسب منيو طلبات وممكن تتغير.</p>
+      </details>
+      <details>
+        <summary>أشهر المشروبات عندكم إيه؟</summary>
+        <p>سبانش لاتيه، آيس سبانش لاتيه، باشن فروت ماتشا، وآيس ستروبيري ماتشا. وعندنا ماتشا كلاسيك، سبانش، وايت موكا، فانيليا وكراميل، ساخن أو مثلج.</p>
       </details>
     </div>
   </div>
