@@ -3,12 +3,23 @@
 > Specialty coffee shop and matcha bar at 15 Al Mahrouki St, Ard El Golf, Nasr City, Cairo, Egypt. Espresso drinks, iced and blended lattes, and Japanese matcha. Dine-in, takeaway, and delivery via Talabat.
 
 ## Key facts
-- Address: 15 Al Mahrouki St, Ard El Golf, Nasr City, Cairo, Egypt (a few minutes from Heliopolis and Merryland)
+- Address: 15 Al Mahrouki St, Ard El Golf, Nasr City, Cairo 4451403, Egypt (a few minutes from Heliopolis and Merryland)
 - Hours: Open daily, 9:00 AM – 9:00 PM
-- Phone: +20 15 57897297
-- Delivery: Talabat — https://www.talabat.com/egypt/restaurant/776995/saturdays-specialty-coffee
-- Service: Dine-in, takeaway, delivery
+- Phone: 015 57897297 (international: +20 155 789 7297)
+- Rating: 5.0 from 21 Google reviews
+- Prices: E£90–185 per drink (source: the Saturdays menu on Talabat; prices may change)
+- Matcha: classic, Spanish, white mocha, vanilla and caramel matcha lattes, hot or iced, plus iced strawberry, passion fruit and blueberry matcha
+- Service: Dine-in, takeaway, delivery via Talabat
 - House favourites: Spanish Latte, Iced Spanish Latte, Passion Fruit Matcha, Iced Strawberry Matcha
 
+## Links
+- [Google Maps](https://www.google.com/maps/search/?api=1&query=Saturdays+Specialty+Coffee&query_place_id=ChIJ3VUmaAA_WBQR-BjQn-MYx1I): place listing and directions
+- [Talabat](https://www.talabat.com/egypt/restaurant/776995/saturdays-specialty-coffee): delivery and the source of menu prices
+
 ## Pages
-- [Website](https://saturdayseg.com/): Menu with prices, reviews, FAQ, location and contact
+- [Website](https://saturdayseg.com/): one page with these sections
+  - [About](https://saturdayseg.com/#about): what Saturdays is
+  - [Menu](https://saturdayseg.com/#menu): every drink with prices, by category (Hot Coffee, Iced Coffee, Blended Drinks, Matcha)
+  - [Reviews](https://saturdayseg.com/#reviews): Google reviews
+  - [FAQ](https://saturdayseg.com/#faq): location, hours, delivery, prices, matcha, dine-in and takeaway
+  - [Visit](https://saturdayseg.com/#visit): address, hours, phone and directions
