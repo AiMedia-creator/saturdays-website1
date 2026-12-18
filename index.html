@@ -490,6 +490,8 @@ section{padding:clamp(72px,9vw,120px) 0}
 
 footer{background:var(--espresso);color:var(--cream);padding:34px 0}
 footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:.95rem}
+footer .social{color:inherit;text-decoration:underline;text-underline-offset:3px}
+footer .social:hover,footer .social:focus-visible{text-decoration-thickness:2px}
 footer .tag{font-family:'Shantell Sans',cursive;font-weight:700}
 
 /* hover only where a real pointer can hover */
@@ -820,6 +822,7 @@ footer .tag{font-family:'Shantell Sans',cursive;font-weight:700}
 <footer class="dark">
   <div class="wrap">
     <span>© 2026 Saturdays Specialty Coffee · 15 Al Mahrouki St, Ard El Golf, Nasr City, Cairo</span>
+    <a class="social" href="https://www.instagram.com/saturdayscoffee.eg/" target="_blank" rel="noopener me">Instagram · @saturdayscoffee.eg</a>
     <span class="tag">coffee that feels like a day off <span aria-hidden="true">☕</span></span>
   </div>
 </footer>
